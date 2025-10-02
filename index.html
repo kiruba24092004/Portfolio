@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiruba Shankar K.E | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">Kiruba Shankar K.E.</div>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#uiux">UI/UX</a></li>
+                <li><a href="#webdev">Web Dev</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section-bg">
+        <div class="container">
+            <h1>Hello! I'm Kiruba Shankar</h1>
+            <p>A passionate UI/UX Designer and Web Developer who creates user-friendly, functional digital experiences. I love combining design and development to bring ideas to life.</p>
+        </div>
+    </section>
+
+    <!-- UI/UX Projects -->
+    <section id="uiux">
+        <div class="container">
+            <h2>UI/UX Design Projects</h2>
+            <div class="projects">
+                <div class="project-card">
+                    <h3>eCommerce Website</h3>
+                    <p>Designed a full-featured eCommerce website in Figma with a clean and minimal interface.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Restaurant App</h3>
+                    <p>Created an app with food customization features for a seamless ordering experience.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Smartwatch App UI</h3>
+                    <p>Designed intuitive smartwatch interfaces focusing on usability and simplicity.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Healthcare Appointment App</h3>
+                    <p>Developed an appointment booking UI with smooth navigation and clear layout.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Travel Planner App</h3>
+                    <p>Created a visually appealing app to plan trips with interactive itineraries.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Web Development Projects -->
+    <section id="webdev" class="section-bg">
+        <div class="container">
+            <h2>Web Development Projects</h2>
+            <div class="projects">
+                <div class="project-card">
+                    <h3>Login Page</h3>
+                    <p>Developed a secure and responsive login page with HTML, CSS, and JS validation.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Calculator</h3>
+                    <p>Built a functional calculator application with basic arithmetic operations.</p>
+                </div>
+                <div class="project-card">
+                    <h3>To-Do List</h3>
+                    <p>Created a dynamic task manager to add, delete, and mark tasks as completed.</p>
+                </div>
+                <div class="project-card">
+                    <h3>AI-Based Healthcare App</h3>
+                    <p>Developed an application leveraging AI to provide healthcare recommendations.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Real-Time Weather App</h3>
+                    <p>Built a weather application showing live weather updates using APIs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p>Email: kirubashankar693@gmail.com</p>
+            <p>Location: Pallipat, Thiruvallur, Tamil Nadu</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Kiruba Shankar K.E. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('nav ul li a').forEach(anchor => {
+            anchor.addEventListener('click', function(e){
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
